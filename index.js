@@ -15,7 +15,9 @@ for (let fart of farts) {
 
 clickMe.onmousedown = () => {
     counter += 1;
-    if (counter > 10) {
+    if (counter > 15) {
+	clickMe.innerText = "stop already.";
+    } else if (counter > 10) {
 	clickMe.innerText = "Oh man...";
     } else if (counter > 5) {
 	clickMe.innerText = "Oh... you're into that?";
